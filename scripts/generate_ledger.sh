@@ -82,4 +82,3 @@ if (( total_tx > 0 )); then
       "$category" "${cat_tx[$category]}" "${cat_approved[$category]:-0}" "$issues" "$label"
   done
 fi
-CARD_NUMBER=4111-2222-3333-4444
